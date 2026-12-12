@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "grid_confirmed": true,
+  "grid": {
+    "shape": [
+      241,
+      481
+    ],
+    "lat0": 30.0,
+    "lon0": -100.0,
+    "dlat": -0.25,
+    "dlon": 0.25,
+    "crs": "EPSG:4326",
+    "cells": "centers"
+  },
+  "orography_output_units": "m",
+  "orography_input_units": "m2_s2",
+  "administrative_definition": "IBGE RMR Recife: geometria oficial já registrada no projeto",
+  "source_dataset": "reanalysis-era5-single-levels",
+  "source_download_sha256": "0ac01feefa88cb24b0c36599b3831caee959ac9a5e2d9ac08f0ca3238c623213",
+  "files": {
+    "lsm.npy": {
+      "sha256": "43f0594b16e27e7eae7ddd558d5ab48f4ad45fce4100387d9c3f8a2674dddb0e",
+      "input_sha256": "0ac01feefa88cb24b0c36599b3831caee959ac9a5e2d9ac08f0ca3238c623213",
+      "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels",
+      "acquired_at": "2026-09-09"
+    },
+    "orography.npy": {
+      "sha256": "87c1b5657280df2540da0c7fe875609687b2d132ffa11da80e7c46be3197a069",
+      "input_sha256": "0ac01feefa88cb24b0c36599b3831caee959ac9a5e2d9ac08f0ca3238c623213",
+      "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels",
+      "acquired_at": "2026-09-09"
+    },
+    "rmr.geojson": {
+      "sha256": "c296a9fa727ef9faa036a01b1f2adee364636bca509628f01fd97e099ed13df1",
+      "input_sha256": "c296a9fa727ef9faa036a01b1f2adee364636bca509628f01fd97e099ed13df1",
+      "source_url": "https://geoftp.ibge.gov.br/",
+      "acquired_at": "2026-09-09"
+    }
+  }
+}

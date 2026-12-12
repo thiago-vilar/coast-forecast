@@ -1,0 +1,92 @@
+claim,printed,recomputed,file,tol,status,sha256
+"RPSS D+0, 2015-2025 (%)",31.9,31.942103765756443,acerto_faixas_inmet.csv,0.05,ok,88e47d14c28b4d67
+"RPSS D+1, 2015-2025 (%)",10.9,10.89127699654146,acerto_faixas_inmet.csv,0.05,ok,88e47d14c28b4d67
+"RPSS D+2, 2015-2025 (%)",5.2,5.24554448564277,acerto_faixas_inmet.csv,0.05,ok,88e47d14c28b4d67
+"RPSS D+3, 2015-2025 (%)",4.1,4.07401706976007,acerto_faixas_inmet.csv,0.05,ok,88e47d14c28b4d67
+"RPSS D+0, blind test (%)",32.5,32.4969752083975,acerto_faixas_inmet.csv,0.05,ok,88e47d14c28b4d67
+"RPSS D+1, blind test (%)",11.3,11.34437389219067,acerto_faixas_inmet.csv,0.05,ok,88e47d14c28b4d67
+"RPSS D+2, blind test (%)",5.8,5.78644673213271,acerto_faixas_inmet.csv,0.05,ok,88e47d14c28b4d67
+"RPSS D+3, blind test (%)",4.9,4.9368520146431605,acerto_faixas_inmet.csv,0.05,ok,88e47d14c28b4d67
+"AUC 20-50 mm D+0, 2015-2025",0.964,0.9638466333763922,acerto_faixas_inmet.csv,0.0005,ok,88e47d14c28b4d67
+"AUC 20-50 mm D+1, 2015-2025",0.899,0.8987190527910061,acerto_faixas_inmet.csv,0.0005,ok,88e47d14c28b4d67
+"AUC 20-50 mm D+2, 2015-2025",0.859,0.8586324959351161,acerto_faixas_inmet.csv,0.0005,ok,88e47d14c28b4d67
+"AUC 20-50 mm D+3, 2015-2025",0.841,0.840722371107298,acerto_faixas_inmet.csv,0.0005,ok,88e47d14c28b4d67
+"exact-band accuracy D+0, 2015-2025 (%)",77.6,77.57454993102418,matriz_classes.csv,0.05,ok,24254d260cd34c23
+"exact-band accuracy D+1, 2015-2025 (%)",70.8,70.84049709704064,matriz_classes.csv,0.05,ok,24254d260cd34c23
+"exact-band accuracy D+2, 2015-2025 (%)",69.2,69.15294670615508,matriz_classes.csv,0.05,ok,24254d260cd34c23
+"exact-band accuracy D+3, 2015-2025 (%)",68.8,68.75063087737344,matriz_classes.csv,0.05,ok,24254d260cd34c23
+"always 1-10 mm D+0, 2015-2025 (%)",73.2,73.22005540186903,matriz_classes.csv,0.05,ok,24254d260cd34c23
+"always 1-10 mm D+1, 2015-2025 (%)",83.3,83.2780601911356,matriz_classes.csv,0.05,ok,24254d260cd34c23
+"always 1-10 mm D+2, 2015-2025 (%)",87.7,87.73600317226378,matriz_classes.csv,0.05,ok,24254d260cd34c23
+"always 1-10 mm D+3, 2015-2025 (%)",88.8,88.78037323980809,matriz_classes.csv,0.05,ok,24254d260cd34c23
+four versions: A D+0 (%),31.9,31.94210376575646,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: A D+1 (%),10.9,10.89127699654131,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: A D+2 (%),5.2,5.245544485642802,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: A D+3 (%),4.1,4.074017069759999,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: O D+0 (%),28.9,28.94119681875948,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: O D+1 (%),9.4,9.398430806017624,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: O D+2 (%),4.3,4.344950950606369,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: O D+3 (%),3.5,3.5313346572676845,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: T D+0 (%),-30.0,-29.984780231476268,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: T D+1 (%),-8.9,-8.886374941275013,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: T D+2 (%),-2.9,-2.8612909226595504,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: T D+3 (%),-2.6,-2.570629303399895,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: OT D+0 (%),-31.3,-31.261851774071157,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: OT D+1 (%),-10.4,-10.3521146347322,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: OT D+2 (%),-3.7,-3.670204957114487,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+four versions: OT D+3 (%),-2.9,-2.914462677393186,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+"skill lost without the ocean, D1-3 (%)",14.5,14.527582964816729,quatro_versoes.csv,0.05,ok,6677776f5fe9787a
+  95% CI low,9.0,9.446354766026426,quatro_versoes.csv,0.5,ok,6677776f5fe9787a
+  95% CI high,21.0,20.51407269038901,quatro_versoes.csv,0.5,ok,6677776f5fe9787a
+"ocean share (Shapley) D+0, all bands (%)",3.0,3.3842648399562014,parcela_oceano_completo.csv,0.5,ok,442b2723b57088f7
+"ocean share (Shapley) D+1, all bands (%)",7.0,6.963544087812664,parcela_oceano_completo.csv,0.5,ok,442b2723b57088f7
+"ocean share (Shapley) D+2, all bands (%)",10.0,9.587009933753178,parcela_oceano_completo.csv,0.5,ok,442b2723b57088f7
+"ocean share (Shapley) D+3, all bands (%)",6.0,6.342694109163981,parcela_oceano_completo.csv,0.5,ok,442b2723b57088f7
+ocean share D1-3 (%),7.0,7.476492878237575,parcela_oceano_completo.csv,0.5,ok,442b2723b57088f7
+  95% CI low,5.0,5.131738906934022,parcela_oceano_completo.csv,0.5,ok,442b2723b57088f7
+  95% CI high,10.0,9.908214774792208,parcela_oceano_completo.csv,0.5,ok,442b2723b57088f7
+"ocean share D1-3, blind test (%)",6.0,6.115015234079942,parcela_oceano_completo.csv,0.5,ok,442b2723b57088f7
+ocean share 20-50 mm D+1 (%),25.0,25.331900870000773,parcela_oceano_completo.csv,0.5,ok,442b2723b57088f7
+  95% CI low,17.0,16.779863324040964,parcela_oceano_completo.csv,0.5,ok,442b2723b57088f7
+  95% CI high,34.0,34.43347198862171,parcela_oceano_completo.csv,0.5,ok,442b2723b57088f7
+ocean share 50-100 mm D+0 (%),24.0,24.36232797965592,parcela_oceano_completo.csv,0.5,ok,442b2723b57088f7
+paired PERMANOVA p D+0,0.0001,0.0001,permanova.csv,5e-05,ok,42371be78f937875
+paired PERMANOVA p D+1,0.0001,0.0001,permanova.csv,5e-05,ok,42371be78f937875
+paired PERMANOVA p D+2,0.0502,0.0502,permanova.csv,5e-05,ok,42371be78f937875
+paired PERMANOVA p D+3,0.4101,0.4101,permanova.csv,5e-05,ok,42371be78f937875
+PERMANOVA observed ocean pseudo-F D+0,26.9,26.946347733000778,permanova_oceano_costeiro.csv,0.05,ok,f715f7788b19394c
+PERMANOVA observed ocean pseudo-F D+1,15.3,15.343140806505206,permanova_oceano_costeiro.csv,0.05,ok,f715f7788b19394c
+PERMANOVA observed ocean pseudo-F D+2,12.0,12.040359495720496,permanova_oceano_costeiro.csv,0.05,ok,f715f7788b19394c
+PERMANOVA observed ocean pseudo-F D+3,11.4,11.437275415704809,permanova_oceano_costeiro.csv,0.05,ok,f715f7788b19394c
+"PERMANOVA observed ocean, largest p",0.0002,0.0002,permanova_oceano_costeiro.csv,0.0001,ok,f715f7788b19394c
+PERMANOVA observed ocean n,14520.0,14520.0,permanova_oceano_costeiro.csv,0.0,ok,f715f7788b19394c
+GAM ocean-only part D+0 (%),3.6,3.632783747940074,gam_particao_tres_partes.csv,0.05,ok,04413af0d5790d7d
+GAM ocean-only part D+1 (%),9.8,9.812902052013886,gam_particao_tres_partes.csv,0.05,ok,04413af0d5790d7d
+GAM ocean-only part D+2 (%),13.5,13.532320688093156,gam_particao_tres_partes.csv,0.05,ok,04413af0d5790d7d
+GAM ocean-only part D+3 (%),19.1,19.056161982844284,gam_particao_tres_partes.csv,0.05,ok,04413af0d5790d7d
+GAM ocean total D+0 (%),7.5,7.515737789652834,gam_particao_tres_partes.csv,0.05,ok,04413af0d5790d7d
+GAM ocean total D+1 (%),15.7,15.682425515429756,gam_particao_tres_partes.csv,0.05,ok,04413af0d5790d7d
+GAM ocean total D+2 (%),20.5,20.463155701829425,gam_particao_tres_partes.csv,0.05,ok,04413af0d5790d7d
+GAM ocean total D+3 (%),24.1,24.113876318157697,gam_particao_tres_partes.csv,0.05,ok,04413af0d5790d7d
+heavy cases: median highest P(>=20 mm) D+0 (%),52.0,52.33290195465088,casos_D0_D3.csv,0.5,ok,72f93c8a66ebdcb9
+heavy cases: median highest P(>=20 mm) D+1 (%),8.8,8.77108946442604,casos_D0_D3.csv,0.05,ok,72f93c8a66ebdcb9
+heavy cases: median highest P(>=20 mm) D+2 (%),5.0,5.14427162706851,casos_D0_D3.csv,0.5,ok,72f93c8a66ebdcb9
+heavy cases: median highest P(>=20 mm) D+3 (%),5.0,5.20127154886722,casos_D0_D3.csv,0.5,ok,72f93c8a66ebdcb9
+blind test RPS network D+0,0.0332,0.0331866964343888,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS network D+1,0.0436,0.0436271558343981,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS network D+2,0.0464,0.0463790009203703,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS network D+3,0.0468,0.0468398755141834,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS network D+4,0.0474,0.0473867182763286,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS network D+5,0.0479,0.0479054127899512,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS network D+6,0.0482,0.0481863203387665,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS network D+7,0.0485,0.0484563660637932,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS network D+8,0.0483,0.0483289403426584,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS persistence D+0,0.0755,0.0754820066567921,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS persistence D+1,0.0892,0.0891901727779963,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS persistence D+2,0.0916,0.0916028305753612,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS persistence D+3,0.0901,0.0900608635581888,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS persistence D+4,0.0926,0.0925826954191458,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS persistence D+5,0.0936,0.0936233118511099,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS persistence D+6,0.0963,0.0962864810209579,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS persistence D+7,0.0943,0.0943086612194124,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303
+blind test RPS persistence D+8,0.0978,0.0978431577158617,teste_cego_por_antecedencia.csv,5e-05,ok,2f8deb2b1e2a4303

@@ -1,0 +1,7 @@
+# Versões verificadas na revisão local. Torch foi testado em CPU, Windows/Python 3.12.
+# No cluster, a variante CUDA deve ser escolhida conforme driver e política local.
+# Registro CPU local; NÃO aplicar este arquivo ao venvAI CUDA do cluster.
+torch==2.4.1
+numpy==2.5.2
+numcodecs==0.16.5
+shapely==2.1.2

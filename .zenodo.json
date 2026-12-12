@@ -1,0 +1,20 @@
+{
+  "upload_type": "software",
+  "title": "coast-forecast: hybrid ocean-atmosphere ConvLSTM for probabilistic coastal rainfall forecasts and the ocean's share of the skill",
+  "description": "<p>Code, configuration and result tables behind the paper <em>Coastal Rainfall Forecasting With Deep Learning and Satellite-Based Atmosphere and Ocean Reanalysis Data: How Much Comes From the Ocean in Recife, Brazil</em> (Vilar and Veleda, submitted to IEEE Access). A hybrid ConvLSTM network (U-Net encoder, ConvLSTM memory, ocean branch with partial convolutions, FiLM and gated cross-attention coupling, latent graph, hurdle plus Gamma-mixture output) forecasts daily rainfall probabilities for the Recife Metropolitan Region, Brazil, 0 to 8 days ahead, from ERA5 and ORAS5. A donor-day permutation with a two-player Shapley split measures the ocean's share of the skill. The release contains the network and its tests, the exact configuration and logs of the training run, the inference and permutation scripts, all statistical analyses, the tables behind every number of the paper and a script that recomputes and checks them.</p><p>The trained weights and the inputs of the statistics are in a separate Zenodo data record.</p>",
+  "creators": [
+    {
+      "name": "Vilar, Thiago Cabral",
+      "affiliation": "Department of Oceanography, Federal University of Pernambuco",
+      "orcid": "0009-0005-6181-5961"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["deep learning", "ConvLSTM", "probabilistic forecasting", "precipitation", "ocean-atmosphere coupling", "explainable AI", "Shapley", "permutation importance", "ERA5", "ORAS5", "Recife", "Northeast Brazil"],
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "https://github.com/thiago-vilar/coast-forecast", "relation": "isSupplementTo", "resource_type": "software"},
+    {"identifier": "10.1002/qj.3803", "relation": "references", "resource_type": "publication-article"},
+    {"identifier": "10.5194/os-15-779-2019", "relation": "references", "resource_type": "publication-article"}
+  ]
+}

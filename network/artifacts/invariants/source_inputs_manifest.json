@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "grid": {
+    "shape": [
+      241,
+      481
+    ],
+    "lat0": 30.0,
+    "lon0": -100.0,
+    "dlat": -0.25,
+    "dlon": 0.25,
+    "crs": "EPSG:4326",
+    "cells": "centers"
+  },
+  "rm_code": "030",
+  "municipality_codes": [
+    "2600054",
+    "2601052",
+    "2602902",
+    "2603454",
+    "2606804",
+    "2607208",
+    "2607604",
+    "2607752",
+    "2607901",
+    "2609402",
+    "2609600",
+    "2610707",
+    "2611606",
+    "2613701"
+  ],
+  "inputs": {
+    "cds_reanalysis-era5-single-levels_1979-01-01_00Z_area_grid.nc": "0ac01feefa88cb24b0c36599b3831caee959ac9a5e2d9ac08f0ca3238c623213",
+    "PE_Municipios_2024.zip": "b234853c538f3257c96e74f0708f47ffe0ffe6ee835c924e74a4a4df7f8d3ee9",
+    "Composicao_RM_2024.xlsx": "34cb549866ed518e87a345fb8305c95697a17c61e29ae507e6889a888547dd82"
+  },
+  "static_fields": {
+    "lsm": "land_sea_mask [0,1], CDS ERA5 single levels",
+    "geopotential": "geopotential [m2 s-2] converted to orography [m] by /9.80665"
+  },
+  "output_files": {
+    "lsm.npy": "43f0594b16e27e7eae7ddd558d5ab48f4ad45fce4100387d9c3f8a2674dddb0e",
+    "orography.npy": "87c1b5657280df2540da0c7fe875609687b2d132ffa11da80e7c46be3197a069",
+    "rmr.geojson": "c296a9fa727ef9faa036a01b1f2adee364636bca509628f01fd97e099ed13df1"
+  }
+}

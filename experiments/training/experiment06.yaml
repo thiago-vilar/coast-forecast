@@ -1,0 +1,69 @@
+# Experiment 06: the configuration of the run reported in the paper, copied from logs/experimento06_summary.json
+# ("technical" block, written by the training code itself). Values that differ from the defaults in
+# network/config.py are marked "run".
+run:
+  command: python -u run_pipeline.py --env-mode cluster --data-root <data_zarr> --run-name experimento06 --fold 8 --epochs 30 --precision bf16
+  resumed_with: --resume last          # one restart after a DataLoader worker was killed (logs/*_resume_*.log)
+  hardware: 1 x NVIDIA RTX 3090 (24 GB)
+  wall_time_hours: 299.4               # sum of the epoch times in logs/experimento06.jsonl
+  epochs: 30                           # run (default 100)
+  best_epoch: 21                       # lowest validation CRPS = 1.0002 mm (checkpoint best_val_crps.pt)
+  parameters: 64306059
+  inference_weights: EMA               # the EMA copy replaces the raw floating-point weights at inference
+domain:
+  context_bbox: [30.0, -30.0, -100.0, 20.0]    # N, S, W, E; ERA5 0.25 deg, 241 x 481
+  target_bbox: [-2.0, -12.0, -40.0, -34.0]     # 41 x 25 output grid
+  rmr_bbox: [-7.70, -8.45, -35.25, -34.75]     # envelope; evaluation uses the official RMR polygon (artifacts/invariants/rmr.geojson)
+data:
+  history_days: 16                     # fast branch D-16..D-1
+  slow_days: 64                        # slow branch D-64..D-17, 12 blocks of 4 days
+  slow_block_days: 4
+  lead_days: [0, 1, 2, 3, 4, 5, 6, 7, 8]
+  ocean_months: 12
+  first_year: 1960
+  last_year: 2025
+split:
+  train: [1960, 2014]
+  validation: [2015, 2019]             # fold 8 of the 9 expanding-window folds
+  calibration: [2020, 2021]
+  blind_test: [2022, 2025]             # 15 Mar 2022 - 19 Oct 2025, 1315 issues
+  embargo_days: 73                     # 64 days of context + 9 lead days
+model:
+  encoder_channels: [64, 128, 192, 256, 384]
+  convlstm_scales: [2, 3, 4]
+  convlstm_hidden: [192, 256, 384]
+  graph_blocks: 6
+  ocean_latent_channels: 256
+  ocean_channels_enc: [32, 64, 128, 256]
+  mixture_components: 3
+  mixture_family: gamma
+  rain_distribution_contract: shifted_hurdle_v2
+  use_ocean: true
+  use_graph: true
+  use_recurrence: true
+  dropout: 0.10
+  stochastic_depth: 0.05
+  norm_groups: 8
+training:
+  optimizer: AdamW
+  learning_rate: 2.0e-4
+  weight_decay: 1.0e-4
+  betas: [0.9, 0.95]
+  warmup_fraction: 0.05
+  min_lr: 2.0e-6
+  grad_clip_norm: 1.0
+  batch_size: 1
+  accumulation_steps: 16
+  ema_decay: 0.999                     # run (default 0.9999)
+  num_workers: 6                       # run (default 0)
+  seed: 1
+  amp_dtype: bf16
+  early_stopping_patience: 15
+  monitor_metric: val_crps
+  loss_weights: {nll: 1.00, exceedance: 0.10, soft_fss: 0.10, gradient: 0.05, rps: 0.0}
+  spatial_weights: {land: 0.5, rmr: 0.3}
+preprocessing:
+  robust_scale_vars: [slhf, sshf]      # median / IQR
+  masked_atmo_vars: [sst]              # NaN -> 0 after standardization, with a sea mask
+  drizzle_floor_mm: 1                  # < 1 mm set to zero in the censored target only
+  normalization_file: network/artifacts/stats/norm_stats_fold8.npz   # STATS_ID checked against the checkpoint

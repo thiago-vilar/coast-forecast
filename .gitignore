@@ -1,0 +1,26 @@
+# data, weights and run outputs are never committed (Zenodo data record)
+data/
+network/runs/
+runs/
+outputs/
+*.zarr/
+*.nc
+*.grib
+*.pt
+*.ckpt
+*.tar.gz
+*.pkl
+# local settings
+network/.env
+.env
+configs/paths.yaml
+# python / tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+desktop.ini

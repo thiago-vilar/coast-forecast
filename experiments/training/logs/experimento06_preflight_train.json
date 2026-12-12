@@ -1,0 +1,71 @@
+{
+  "stage": "train",
+  "python": "3.11.15",
+  "platform": "Linux-6.12.0-211.16.1.el10_2.0.1.x86_64-x86_64-with-glibc2.39",
+  "profile": "cluster",
+  "data_root": "<data_zarr>",
+  "artifacts_root": "<network>/artifacts",
+  "runs_root": "<network>/runs",
+  "versions": {
+    "torch": "2.5.1+cu121",
+    "numpy": "2.4.6",
+    "numcodecs": "0.16.5",
+    "shapely": "2.1.2"
+  },
+  "cuda_available": true,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3090",
+    "memory_bytes": 25293225984,
+    "bf16_supported": true
+  },
+  "runtime_probe": "numpy_torch_zstd_ok",
+  "artifacts": {
+    "ids": {
+      "INVENTORY_ID": "inventory:aa58b42bce1eac57178d42af780888be3fa2950c5ec65af32367d668a6b6cc21",
+      "inventory_inspection": "metadata_full",
+      "LANDMASK_ID": "landmask:ccf88a4d9d008f8d0b826753c65617624bf132f781ac8cd8234fb3f16b8bf468",
+      "landmask_provisional": false,
+      "rmr_provisional": false,
+      "REGIONAL_ID": "regional:4e5a25f8501c426f7355575f87880e080e74be459ceb0f46bb3b744de3319ea3",
+      "RMR_ID": "rmr:9403448050e9a59d026d20341d469f64ab4ed673bb02c7f19310ea5bea9097ff",
+      "OCEANMASK_ID": "oceanmask:d5665a05ca32c6d125524e47b34fe86512206894e90c6ee70644e6d6048cb468",
+      "OROGRAPHY_ID": "orography:b7f81748816e894bbcf2cccc55fff4c30197511e1c12489c9800845516e1117e",
+      "invariants_verified": true,
+      "INVARIANTS_ID": "invariants:e95f62a08a27d81dba84922fe2a6fdb553cbac25a885dff7ef1e136fb0ddb5e0"
+    },
+    "grid_shape": [
+      241,
+      481
+    ],
+    "lsm_range": [
+      0.0,
+      1.0
+    ],
+    "orography_range_m": [
+      -89.5284423828125,
+      5082.75537109375
+    ],
+    "rmr_geometry_type": "MultiPolygon",
+    "rmr_bounds": [
+      -35.2659685,
+      -8.6093568,
+      -34.8200458,
+      -7.6824294
+    ],
+    "rmr_weight_sum": 1.0,
+    "rmr_nonzero_cells": 9,
+    "inventory_id": "inventory:aa58b42bce1eac57178d42af780888be3fa2950c5ec65af32367d668a6b6cc21",
+    "metadata_checked": false,
+    "fold": 8,
+    "stats_pending": false,
+    "stats_id": "stats:94f51fc7c08556fb8d4dc05d4810eb02ded6e4b51d2387909d6ed01443678aa2",
+    "next_step": "train_on_cluster"
+  },
+  "inventory_id": "inventory:aa58b42bce1eac57178d42af780888be3fa2950c5ec65af32367d668a6b6cc21",
+  "stats_id": "stats:94f51fc7c08556fb8d4dc05d4810eb02ded6e4b51d2387909d6ed01443678aa2",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "inventário verifica metadados/eixos, não o conteúdo integral dos chunks"
+  ]
+}

@@ -1,0 +1,18 @@
+# Environment that runs the tests and all CPU analyses. The GPU runs used Python 3.11 with a CUDA build of PyTorch
+# (torch 2.4.x); network/constraints-tested.txt lists the CPU versions checked during development.
+name: coast-forecast
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy>=2.0,<3
+  - numcodecs>=0.15
+  - shapely>=2.0,<3
+  - pandas>=2.2
+  - scipy>=1.13
+  - scikit-learn>=1.5
+  - matplotlib>=3.8
+  - pillow
+  - pytest>=8
+  - pip
+  - pip:
+      - torch>=2.4,<3

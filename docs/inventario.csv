@@ -1,0 +1,27 @@
+origem (pasta do projeto),destino,papel,onde fica
+deep_learning_forecast/oceanatmo/*.py,network/oceanatmo/,"rede: modelo, dados, perdas, métricas, checkpoint",repositório
+"deep_learning_forecast/{config,train,evaluate,predict,run_pipeline,data_loader,model}.py",network/,"configuração única, treino, avaliação, inferência, pipeline",repositório (caminhos do cluster trocados por /path/to)
+deep_learning_forecast/scripts/*.py,network/scripts/,"preflight, inventário, máscaras, estatísticas, baselines, lançador",repositório
+deep_learning_forecast/tests/*.py,network/tests/,92 testes em CPU com dados sintéticos,repositório (1 teste adaptado ao .env público)
+"deep_learning_forecast/{PASSOS,README,painel_arquitetura_rede}.md",network/,runbook do cluster e documentação em português,repositório (caminhos trocados)
+"deep_learning_forecast/artifacts/{invariants,masks,inventory}",network/artifacts/,"máscaras, invariantes e inventário congelados",repositório (data_root_runtime do inventário trocado; fora do ID)
+experimentos_no_cluster/arquivo_cluster/.../stats/norm_stats_fold8.npz,network/artifacts/stats/,normalização da dobra 8 (STATS_ID do checkpoint),repositório
+"deep_learning_forecast/.env, .env.example, .env.cluster.example","network/.env.example, .env.cluster.example",perfis de ambiente,"só os exemplos, reescritos; .env fica de fora"
+"deep_learning_forecast/runs/logs/experimento06*.{jsonl,log}, summary, preflight",experiments/training/logs/,registro do treino,repositório (caminhos trocados)
+deep_learning_forecast/runs/checkpoints/experimento06/best_val_crps.pt,best_val_crps.pt,"pesos do experimento 06 (época 21, EMA)",Zenodo (dados)
+"deep_learning_forecast/runs/checkpoints/experimento06/{last,epoch_*,step_*}.pt",—,checkpoints intermediários,fora
+"deep_learning_forecast/runs/logs/experimento06_{validation,calibration,blindtest,pipeline}*.json",experiment06_*.json,avaliações oficiais,Zenodo (dados; caminhos trocados)
+"reanalise06.py (prepare, write_json); curto06/tsm.py (KEYS, tensor); pacote_cluster_permuta06/anomalia06.py (prob, controle_A, doy366, gravar_json)",experiments/common.py,funções usadas pela inferência e pela permutação,repositório (só as funções usadas; caminhos por variável de ambiente)
+"pacote_cluster_simetria06/simetria06.py, rodar.sh",experiments/full_grid_inference/,condição A em grade completa,repositório (só a condição A)
+"pacote_cluster_permuta06/permuta06.py, permuta06.sh",experiments/permutation/,permutação por dia doador,repositório
+pacote_cluster_permuta06/analise_permuta06.py (versão final da análise),analysis/common.py,rotinas estatísticas compartilhadas,repositório
+pacote_cluster_permuta06/preencher_v7.py,analysis/a02_ocean_share.py,parcela do oceano e PERMANOVA pareada,repositório (sem o preenchimento do artigo)
+"notebook da análise (células de acerto por faixa, matriz, quatro versões, médio prazo, casos, PERMANOVA, composições, GAM)",analysis/a01–a08,estatísticas do artigo,repositório
+experimentos_no_cluster/resultado_permuta06.tar.gz,permutation_run.tar.gz,3872 emissões × 4 condições,Zenodo (dados; plano.json com caminho relativo)
+"pacote_cluster_simetria06/dados/{tp_alvo,series_caixas}_1959_2025.npz",mesmo nome,chuva-alvo e séries por caixa,Zenodo (dados)
+complementos_locais/diagnostico_falsos_negativos/extracoes/oras5_*.npz,mesmo nome,campos mensais do ORAS5,Zenodo (dados)
+"complementos_locais/diagnostico_falsos_negativos/scripts/{01,06,08/d}*.py",data_preparation/01–03,extração das séries e do ORAS5,repositório
+Artigo_v5/... figuras_v11.py,figures/paper_figures.py,figuras 1–4 do artigo,repositório
+forecast-coast/ (esqueleto antigo),—,substituído por esta versão,fora
+"pacote_cluster_{anomalia06,anomalia06_v2,dia06,noite06,oclusao06,oclusao10,simetria06/relatorio}, curto06, ablacao_tsm06.py",—,caminhos exploratórios que o artigo não usa,fora (citados em docs/experiments.md)
+"arquivo_pesquisa/, rascunhos e PDFs antigos do artigo, Proposta .docx",—,material de trabalho,fora

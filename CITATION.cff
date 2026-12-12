@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and this release."
+title: "coast-forecast: hybrid ocean-atmosphere ConvLSTM for probabilistic coastal rainfall forecasts and the ocean's share of the skill"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/thiago-vilar/coast-forecast"
+authors:
+  - family-names: Vilar
+    given-names: Thiago Cabral
+    email: thiago.vilar@ufpe.br
+    orcid: "https://orcid.org/0009-0005-6181-5961"
+    affiliation: "Department of Oceanography, Federal University of Pernambuco"
+keywords:
+  - deep learning
+  - ConvLSTM
+  - probabilistic forecasting
+  - precipitation
+  - ocean-atmosphere coupling
+  - explainable AI
+  - Shapley
+  - ERA5
+  - ORAS5
+  - Recife
+# doi and date-released are added when Zenodo publishes the release
+preferred-citation:
+  type: article
+  title: "Coastal Rainfall Forecasting With Deep Learning and Satellite-Based Atmosphere and Ocean Reanalysis Data: How Much Comes From the Ocean in Recife, Brazil"
+  authors:
+    - family-names: Vilar
+      given-names: Thiago Cabral
+      orcid: "https://orcid.org/0009-0005-6181-5961"
+    - family-names: Veleda
+      given-names: Doris Regina Aires
+      orcid: "https://orcid.org/0000-0003-2103-5950"
+  journal: "IEEE Access"
+  year: 2026
+  status: submitted
