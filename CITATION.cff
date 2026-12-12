@@ -22,7 +22,14 @@ keywords:
   - ERA5
   - ORAS5
   - Recife
-# doi and date-released are added when Zenodo publishes the release
+# the software DOI and date-released are added when Zenodo publishes the release
+references:
+  - type: dataset
+    title: "coast-forecast data record: trained weights and inputs of the statistics"
+    doi: "10.5281/zenodo.25135639"
+    authors:
+      - family-names: Vilar
+        given-names: Thiago Cabral
 preferred-citation:
   type: article
   title: "Coastal Rainfall Forecasting With Deep Learning and Satellite-Based Atmosphere and Ocean Reanalysis Data: How Much Comes From the Ocean in Recife, Brazil"

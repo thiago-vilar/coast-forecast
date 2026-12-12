@@ -8,7 +8,7 @@ python analysis/check_paper_numbers.py          # writes results/paper_numbers.c
 
 ## Level 2 — every table (CPU, 1–2 h)
 
-1. Download the data record from Zenodo (DOI in `CITATION.cff`) and unpack it into one folder, e.g. `data/`:
+1. Download the data record from Zenodo (doi:10.5281/zenodo.25135639) and unpack it into one folder, e.g. `data/`:
    `permutation_run/`, `tp_alvo_1959_2025.npz`, `series_caixas_1959_2025.npz`, `oras5_mensal_0p5.npz`,
    `oras5_sal_mld_0p5.npz`, `experiment06_blindtest_2022_2025.json`.
 2. Check the files: `sha256sum -c MANIFEST.sha256` inside that folder.

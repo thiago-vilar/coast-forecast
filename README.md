@@ -39,7 +39,7 @@ with the source file and its SHA-256, is in [`docs/traceability.md`](docs/tracea
 
 1. **Check the paper's numbers** (seconds, no data): `python analysis/check_paper_numbers.py`
 2. **Recompute every table** (1–2 h on a laptop CPU): download the data record from Zenodo
-   (DOI in `CITATION.cff`), then `bash analysis/run_all.sh /path/to/data`
+   ([doi:10.5281/zenodo.25135639](https://doi.org/10.5281/zenodo.25135639)), then `bash analysis/run_all.sh /path/to/data`
 3. **Run the network** (GPU, ERA5/ORAS5 Zarr stores): see [`docs/reproduce.md`](docs/reproduce.md). Training took
    299 h on one RTX 3090; the permutation took about 11 h.
 
@@ -56,7 +56,7 @@ pytest network/tests tests        # 90+ CPU tests on synthetic data, plus the pr
 No reanalysis data are redistributed here. ERA5 (Hersbach et al., 2020) and ORAS5 (Zuo et al., 2019) are
 available from the Copernicus Climate Data Store; [`docs/data.md`](docs/data.md) lists every variable, level, domain
 and period. The trained weights (`best_val_crps.pt`, 982 MB), the permutation outputs and the derived series used by
-the statistics are in the Zenodo data record.
+the statistics are in the Zenodo data record [doi:10.5281/zenodo.25135639](https://doi.org/10.5281/zenodo.25135639).
 
 ## License
 
